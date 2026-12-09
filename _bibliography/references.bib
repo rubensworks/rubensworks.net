@@ -1,3 +1,17 @@
+@inproceedings{crum_swat4hcls_vcfcv_2027,
+  author    = {Crum, Elias and Buelens, Bart and Ertaylan, Gokhan and Taelman, Ruben},
+  title     = {VCF Core Vocabulary: A Semantic Foundation for RDF Representations of VCF},
+  month     = {feb},
+  booktitle = {Proceedings of the 18th International SWAT4HCLS Conference},
+  year      = {2027},
+  url       = {https://eliascrum.info/publications/papers/swat4hcls-2027-vcf-core-paper.pdf},
+  abstract  = {
+Connecting genomic observations to biomedical knowledge depends on preserving the context that makes each observation interpretable. In the Variant Call Format (VCF), overlooking version rules, field declarations, or sample-specific allele relationships can silently associate evidence with the wrong variant. Existing semantic models leave parts of this context to application-specific conventions, limiting what users can retrieve and integrate without losing context. We developed VCF Core, a vocabulary that makes this context explicit and provides version-specific representations for VCF 4.1–4.5, allowing data to be interpreted according to the specification version the file declares. This paper evaluates VCF Core's specification coverage, robustness, and practical utility. Our reproducible workflow combines competency questions, specification-derived tests, negative controls, cross-implementation comparisons, and semantic round-tripping, with explicit expected answers and transparent reporting of passing, failing, and untested requirements. VCF Core offers two sample profiles: expanded, which gives each VCF sample value a dedicated resource, and condensed, which stores sample values in compact vectors. The specification-derived assessment demonstrates preservation in all 210 test cases in both profiles, and direct structural retrieval in all 210 expanded and 165 condensed cases, exercising 53 of 94 registered VCF specification requirements. A synthetic integration experiment further demonstrates that standard SPARQL queries can correctly join local-allele evidence to external annotations while retaining source provenance, without application-specific decoding. By making VCF interpretation context explicit through native graph relationships, VCF Core turns operations otherwise dependent on format-specific code into reusable semantic structures, providing a foundation for conversion and querying while enabling the incorporation of source observations with broader biomedical knowledge.
+},
+  _type     = {Conference}
+}
+
+
 @inproceedings{taelman_iswc_vision_symbioticknowledgegraphs_2026,
   author    = {Taelman, Ruben},
   title     = {Symbiotic Knowledge Graphs: A Vision for Semantic Brain-Computer Interfaces},
