@@ -530,6 +530,8 @@ Total PhD symposium publications: {% bibliography_count --query @*[_type=PhD Sym
     * 2018 ([Developers' Track](https://www2018.thewebconf.org/program/developers-track/))
 * [International Conference on Cooperative Information Systems](https://coopis.scitevents.org/Home.aspx)
     * 2025 - 2026
+* [Solid Symposium](https://sosy2027.org/)
+    * 2027
 * [International Conference on Ontologies, DataBases, and Applications of Semantics (ODBASE)](http://www.otmconferences.org/index.php/conferences/odbase-2020)
     * 2020
 * [SEMANTiCS Conference](https://semantics.cc/)
