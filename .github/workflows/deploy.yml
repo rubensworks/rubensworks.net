@@ -51,7 +51,7 @@ jobs:
       # needs `dist/` here, with the trailing slash and no glob.
       - name: Deploy 🚀
         if: startsWith(github.ref, 'refs/heads/master')
-        run: rsync -r --quiet -e "ssh -p $SCP_PORT -o 'StrictHostKeyChecking=no'" dist/* $SCP_USER@rubensworks.net:$SCP_LOCATION
+        run: rsync -r --quiet -e "ssh -p $SCP_PORT -o 'StrictHostKeyChecking=no'" dist/* $SCP_USER@167.71.71.178:$SCP_LOCATION
         env:
           SCP_PORT: ${{ secrets.SCP_PORT }}
           SCP_USER: ${{ secrets.SCP_USER }}
