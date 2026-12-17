@@ -1,4 +1,40 @@
 {
+  "img/blog/agentic-engineering-open-source/claude-cloud.png": {
+    "bytes": 152865,
+    "sha256": "8ca7a6d58a5cb68f"
+  },
+  "img/blog/agentic-engineering-open-source/claude-cloud.webp": {
+    "bytes": 84654,
+    "sha256": "f51fb001a557a0d8"
+  },
+  "img/blog/agentic-engineering-open-source/claude-cloud.avif": {
+    "bytes": 58898,
+    "sha256": "40b9648af76190f6"
+  },
+  "img/blog/agentic-engineering-open-source/guardrails.jpg": {
+    "bytes": 136847,
+    "sha256": "6f8fa3901976f205"
+  },
+  "img/blog/agentic-engineering-open-source/guardrails.webp": {
+    "bytes": 92286,
+    "sha256": "dc81a15940007e11"
+  },
+  "img/blog/agentic-engineering-open-source/guardrails.avif": {
+    "bytes": 53734,
+    "sha256": "0ee6ffbabf2e178f"
+  },
+  "img/blog/agentic-engineering-open-source/pr-checks.png": {
+    "bytes": 183305,
+    "sha256": "fdab8f6bb549ca30"
+  },
+  "img/blog/agentic-engineering-open-source/pr-checks.webp": {
+    "bytes": 103068,
+    "sha256": "5e6007e882cb77ed"
+  },
+  "img/blog/agentic-engineering-open-source/pr-checks.avif": {
+    "bytes": 69845,
+    "sha256": "182a68617e3a5f0a"
+  },
   "img/blog/apartments.jpg": {
     "bytes": 197256,
     "sha256": "9dd4888591fc3462"
@@ -468,16 +504,16 @@
     "sha256": "0886dccf21fceb6d"
   },
   "img/ruben-400.jpg": {
-    "bytes": 22570,
-    "sha256": "6c4f5dfdf9de23e2"
+    "bytes": 22578,
+    "sha256": "0e8ea8989d347b57"
   },
   "img/ruben-400.webp": {
     "bytes": 17250,
     "sha256": "73802bfa892d504f"
   },
   "img/ruben-400.avif": {
-    "bytes": 10601,
-    "sha256": "94610cbc1378a479"
+    "bytes": 10706,
+    "sha256": "b22b4381aad6da4a"
   },
   "img/ruben-64.jpg": {
     "bytes": 1423,
