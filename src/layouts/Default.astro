@@ -45,8 +45,6 @@ const url = (Astro.props as Props).url ?? Astro.url.pathname
     <main class="page-content">
       <div class="wrapper">
         <slot />
-
-        {comments && <Comments url={url} />}
       </div>
     </main>
 
