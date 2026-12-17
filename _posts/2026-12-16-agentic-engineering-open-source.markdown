@@ -100,7 +100,8 @@ the only difference being that the AI agent is much faster and never sleeps.
 Another advantage of these cloud agents is that they can easily run in the background,
 without requiring an active process on your local machine.
 This is especially useful if your laptop is not always online,
-or if you're on the go and you quickly want to interact with your cloud sessions from your phone.
+if you want to kick off long-running experimental sessions while you're asleep,
+or if you're on the go and quickly want to interact with your cloud sessions from your phone.
 
 Cloud agents are also very useful for producing preliminary benchmark results.
 Note however that these cloud machines can have fluctuating performance,
@@ -226,6 +227,16 @@ I usually solve this by avoiding merging AI-generated code too quickly if the co
 After my initial review, I let it simmer in my mind a bit (sometimes for multiple days), until I'm confident enough about my understanding of it.
 
 ## Statistics of the Comunica project
+
+While I work on [a lot of different open source projects](https://github.com/rubensworks/),
+[Comunica](https://comunica.dev/) is the one I spend the most effort on.
+Comunica has been around for almost 10 years,
+and I still have a huge backlog of things I want to do with this project.
+However, in this past year, I have managed to progress significantly faster through this backlog.
+Especially over the past six months, I was able to incorporate several performance improvements
+that I had wanted to work on for years, but never found the time for.
+This led to two important releases with significant speedups
+in [centralized](https://comunica.dev/blog/2026-11-24-release_5_5/) and [federated](https://comunica.dev/blog/2026-12-11-release_5_6/) query performance.
 
 I asked Claude to compile some statistics about the 287 (AI-assisted) pull requests I opened to Comunica this past year.
 The numbers below are Claude's, but the text and insights are mine.
