@@ -172,7 +172,7 @@ When initiating a new session, starting off with sharing high-level ideas and ne
 When giving feedback on code that the agent produced,
 I tend to ask short probing questions instead of making specific demands.
 For example, instead of saying *"This part of the code is incorrect due to X, so do Y."*,
-I ask *"Are you sure this is necessary?"*.
+I ask *"Are you sure this is necessary?"*, or *"Why is this needed? Explain it to me."*.
 This often encourages the agent to explore the underlying cause of a problem,
 which may lead to a better solution than the one you may have had in mind.
 
@@ -238,10 +238,32 @@ that I had wanted to work on for years, but never found the time for.
 This led to two important releases with significant speedups
 in [centralized](https://comunica.dev/blog/2026-11-24-release_5_5/) and [federated](https://comunica.dev/blog/2026-12-11-release_5_6/) query performance.
 
-I asked Claude to compile some statistics about the 287 (AI-assisted) pull requests I opened to Comunica this past year.
-The numbers below are Claude's, but the text and insights are mine.
+### Performance improved more quickly
+
+We have been tracking Comunica's performance for every commit on the master branch since mid-2024.
+Since then, we have continuously worked on improving performance, initially through manual coding.
+This led to steady improvements,
+but at that rate, I knew it would take many years to get through the long list of optimizations I wanted to incorporate.
+During my first months with GitHub Copilot's agent, this did not noticeably change.
+However, after switching to Claude Code in the second half of the year,
+performance improved dramatically.
+Comunica is now 41× faster on the WatDiv benchmark and 27× faster on BSBM (both standard SPARQL benchmarks) than in mid-2024,
+as shown in the figure below.
+These improvements were achieved iteratively,
+by giving the agent tasks from the list of optimizations I had planned.
+For me, this is a clear sign that the productivity gains of coding agents are real.
+More details on these performance experiments can be found on [Comunica's performance page](https://comunica.dev/performance/),
+and details around changes that lead to these improvements are in the [Comunica v5.5 release blog post](https://comunica.dev/blog/2026-11-24-release_5_5/).
+
+<p class="post-figure">
+    <img src="/img/blog/agentic-engineering-open-source/comunica-speedup.svg" alt="Line chart of Comunica's speedup on WatDiv and BSBM since mid-2024" />
+    <center><em>Speedup of Comunica on WatDiv and BSBM, relative to mid-2024 (log scale). Dots are individual measurements, with a median line.</em></center>
+</p>
 
 ### Pull request survival rate
+
+For the remaining statistics, I asked Claude to analyze the 287 (AI-assisted) pull requests I opened to Comunica this past year.
+The numbers below are Claude's, but the text and insights are mine.
 
 For the first half of this year (when I used Claude Sonnet through GitHub Copilot's cloud agent),
 16 pull requests were opened to Comunica.
