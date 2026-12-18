@@ -20,7 +20,7 @@ and more.
 <!--more-->
 
 
-I consider 2026 the year programming died and got replaced by coding agents.
+I will look back at 2026 as the year programming died and got replaced by coding agents.
 Programming has always been an important part of my life,
 in which I loved the feeling of reward after chasing a bug for hours or days,
 and then finally fixing it.
@@ -35,10 +35,10 @@ In this post, I will be sharing my experience regarding the maintenance of a num
 This may be helpful to people new to the field of agentic engineering.
 Note that the insights below are based on my personal experience,
 so they might not necessarily translate to your workflow.
-And given the rapid evolution of AI technology, they may quickly become invalid over time.
+And given the rapid evolution of AI technology, they may become invalid over time.
 
-The findings below are based on my experiences with primarily GitHub Copilot and Claude Code:
-in the first half of 2026, I mainly used GitHub Copilot (Open Source subscription, mostly using Sonnet),
+The findings below are based on my experiences with primarily GitHub Copilot and Claude Code.
+In the first half of 2026, I mainly used GitHub Copilot (Open Source subscription, mostly using Sonnet),
 whereas in the second half of 2026 I mainly used Claude Code ([Ultra subscription, for open source](https://claude.com/contact-sales/claude-for-oss), mostly using Opus 5.5).
 
 <img src="/img/blog/agentic-engineering-open-source/guardrails.jpg" alt="Road with guardrails and signs" class="feature-img" />
@@ -62,7 +62,7 @@ but agents can usually figure out on their own if this is necessary.
 
 Related to this, standard context management is quite effective.
 While many of my sessions are short-lived,
-I also have several long-lived sessions that produced dozens of pull requests.
+I also have several long-lived sessions that produced many dozens of pull requests.
 Automatic context compaction handles such long sessions very well.
 For this reason, I do not use tools such as [Caveman](https://collectivebrain.de/en/skills/caveman/) and [rtk](https://github.com/rtk-ai/rtk) to reduce token usage.
 
@@ -76,7 +76,7 @@ Since current LLM technology is probabilistic,
 AI agents will make mistakes,
 [sometimes with dramatic consequences](https://www.theguardian.com/technology/2026/apr/29/claude-ai-deletes-firm-database).
 For this reason, running AI agents in sandboxes is considered a good practice.
-This limits their blast radius, for example by allowlisting the commands they are allowed to execute.
+This limits their blast radius, for example by whitelisting the commands they are allowed to execute.
 There are a number of [options for locally setting up a sandbox](https://rywalker.com/research/local-agent-sandboxes) for your agents.
 When I work locally, I just use Anthropic's Sandbox Runtime (built into Claude Code).
 
@@ -85,8 +85,8 @@ It allows you to create cloud sessions, each running in their own sandbox, and e
 If something goes horribly wrong with this environment, you can simply recreate the session and start over.
 
 These cloud sessions can also be connected to your GitHub repositories.
-I never allow agents to push to my master branches directly;
-instead, I instruct them to make pull requests that I can review.
+I never allow agents to push to my master branches directly.
+Instead, I instruct them to make pull requests that I can review.
 My reviews then end up back in the cloud agent, which can process the comments.
 In this way of working through GitHub pull requests,
 communicating with an AI agent is nearly identical to communicating with a human,
@@ -219,6 +219,8 @@ To cope with this, I usually limit myself to two or three active sessions at the
 unless there are some long-running sessions that require little input from me.
 Related to this, I also learned to accept that it's fine if I don't continue with a session immediately once it's done,
 which can happen if I want to reserve my mental capacity for another session.
+There's a lot of talk about context management for agents,
+but we must not forget about our brain's context.
 
 Third, once you are getting comfortable with the agent,
 there's the danger of trusting its outcomes too much,
@@ -247,20 +249,20 @@ but at that rate, I knew it would take many years to get through the long list o
 During my first months with GitHub Copilot's agent, this did not noticeably change.
 However, after switching to Claude Code in the second half of the year,
 performance improved dramatically.
-Comunica is now 41× faster on the WatDiv benchmark and 27× faster on BSBM (both standard SPARQL benchmarks) than in mid-2024,
+Comunica is now 41 times faster on the WatDiv benchmark and 27 times faster on BSBM (both standard SPARQL benchmarks) than in mid-2024,
 as shown in the figure below.
 These improvements were achieved iteratively,
-by giving the agent tasks from the list of optimizations I had planned.
+by giving the agent tasks from the list of specific changes and optimizations I had planned.
 For me, this is a clear sign that the productivity gains of coding agents are real.
 More details on these performance experiments can be found on [Comunica's performance page](https://comunica.dev/performance/),
-and details around changes that lead to these improvements are in the [Comunica v5.5 release blog post](https://comunica.dev/blog/2026-11-24-release_5_5/).
+and details around changes that led to these improvements are in the [Comunica v5.5 release blog post](https://comunica.dev/blog/2026-11-24-release_5_5/).
 
 <p class="post-figure">
     <img src="/img/blog/agentic-engineering-open-source/comunica-speedup.svg" alt="Line chart of Comunica's speedup on WatDiv and BSBM since mid-2024" />
     <center><em>Speedup of Comunica on WatDiv and BSBM, relative to mid-2024 (log scale). Dots are individual measurements, with a median line.</em></center>
 </p>
 
-### Pull request survival rate
+### Pull request survival rate increased
 
 For the remaining statistics, I asked Claude to analyze the 287 (AI-assisted) pull requests I opened to Comunica this past year.
 The numbers below are Claude's, but the text and insights are mine.
@@ -273,7 +275,7 @@ In the second half of this year (when I used Claude Opus 5.5 through Claude Code
 Of those, 91% eventually got merged, with 86% passing their CI first run.
 Through this, I experienced a clear increase in code quality with better models, which these statistics confirm.
 
-### Pull request change rate
+### Large pull requests required more changes
 
 About 25% of pull requests could be merged without any required changes asked by me.
 About 10% of the pull requests led to a change of 50% or more lines of code compared to their first version.
@@ -286,7 +288,7 @@ while pull requests of up to 25 changed lines of code led to only 0.4 comments o
 About half of the comments I left were related to code comments or documentation,
 while the other half concerned architecture, design, or performance.
 
-### Session size
+### Short and long sessions
 
 Most coding sessions (100) I initiated led to only a few pull requests (1-5), half of which led to just a single pull request.
 I did, however, initiate 9 sessions that led to many pull requests (20+).
@@ -305,15 +307,15 @@ the agent sometimes intentionally skips the check.
 This shows that agent-driven guardrails alone are never enough,
 and that strict external checks outside of the agent's control are still necessary.
 
-All of the other CI failures were caused by issues the agent could not easily check on its own,
+All of the other CI failures were caused by issues the agent could not always easily check on its own,
 such as performance regressions, failing specification tests, or bundle size becoming too high.
 
 ## Conclusions
 
-Programming may be dead, but software engineering is very much alive.
+Programming may be dead, but software engineering is very much alive (maybe even more so than before).
 Coding agents have taken over most of the code *production*,
 with humans steering agents and *verifying* their output.
-In my experience, the developers and projects that will benefit most from this shift
+In my experience, the engineers and projects that will benefit most from this shift
 are the ones that embrace it,
 communicate effectively with agents,
 and constrain them using strong guardrails.
@@ -323,4 +325,8 @@ On the one hand, maintainers can get much more work done in a limited time,
 but since others have this ability as well,
 it can cause a flood of outside contributions.
 In the future, we will have to learn ways to cope with this flood.
-In any case, having effective guardrails within your project will help you advance more quickly.
+
+AI has rapidly changed the world of software engineering,
+and more changes are likely to come.
+These changes can lead to better software,
+but only if we keep our guardrails up.
