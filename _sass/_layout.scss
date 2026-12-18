@@ -309,6 +309,22 @@ a.source {
   text-align: justify;
 }
 
+// Running text. Set on the container rather than on `p` and `li`, so that anything aligning
+// itself (`.post-figure`, `.plot`, `<center>`) still wins.
+.prose {
+    text-align: justify;
+    hyphens: auto;
+
+    h1, h2, h3, h4, h5, h6 {
+        text-align: left;
+        hyphens: manual;
+    }
+
+    code, pre {
+        hyphens: manual;
+    }
+}
+
 .post-content {
     margin-bottom: $spacing-unit;
 
@@ -686,6 +702,8 @@ figure {
 
 .cv-biography {
     font-weight: bold;
+    hyphens: auto;
+    text-align: justify;
 }
 
 .cv-listing {
