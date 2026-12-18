@@ -5,7 +5,7 @@
 export const site = {
   title: 'Ruben Taelman',
   email: 'example@example.com',
-  description: 'Computer scientist, researcher, programmer\n',
+  description: 'Computer scientist, researcher, engineer\n',
   baseurl: '',
   excerptSeparator: '<!--more-->',
   url: 'https://www.rubensworks.net',

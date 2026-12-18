@@ -23,7 +23,7 @@ const NOT_A_PAGE = (file) => file === '404.html'
  * The site-wide tagline is the description of last resort, and any page still carrying it is
  * a page nobody has described.
  */
-const SITE_TAGLINE = 'Computer scientist, researcher, programmer'
+const SITE_TAGLINE = 'Computer scientist, researcher, engineer'
 
 /**
  * Pages that legitimately share a description with another, listed rather than excused in
