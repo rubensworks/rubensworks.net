@@ -31,7 +31,7 @@ const { title, url, start, end, body, excerpt, description } = Astro.props as Pr
     </div>
   </header>
 
-  <div class="post-content" itemprop="articleBody">
+  <div class="post-content prose" itemprop="articleBody">
     <Fragment set:html={body} />
   </div>
 

@@ -56,7 +56,7 @@ const runkitScript = `
     <p class="post-meta"><time about={url} datetime={dateToXmlSchema(date)} itemprop="datePublished" property="schema:datePublished">{dateLong(date)}</time>{author && <Fragment> • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span itemprop="name">{author}</span></span></Fragment>}</p>
   </header>
 
-  <div class="post-content" itemprop="articleBody">
+  <div class="post-content prose" itemprop="articleBody">
     <slot />
   </div>
 

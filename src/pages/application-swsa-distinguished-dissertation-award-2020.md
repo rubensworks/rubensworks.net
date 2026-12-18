@@ -2,6 +2,7 @@
 layout: ../layouts/Page.astro
 title: 'Application for SWSA Award'
 permalink: '/application-swsa-distinguished-dissertation-award-2020/'
+prose: true
 description: "Ruben Taelman's application for the 2020 SWSA Distinguished Dissertation Award, for the dissertation Storing and Querying Evolving Knowledge Graphs on the Web."
 ---
 
