@@ -5,7 +5,7 @@ tags:        [ ai, coding, agentic, engineering, open source, lessons ]
 comments:    true
 title:       "Agentic engineering in open source"
 subtitle:    "Lessons learned from a year of working with AI coding agents."
-date:        2026-12-16 15:00:00 +0100
+date:        2026-12-18 13:00:00 +0100
 feature_img: /img/blog/agentic-engineering-open-source/guardrails.jpg
 ---
 <p class="post-abstract" markdown="1">
